@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deskline | HR & IT Helpdesk</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="logo" aria-hidden="true">D</span><span>deskline<span class="brand-dot">.</span><small>WORKPLACE HELPDESK</small></span></div>
+  <div class="nav-label">WORKSPACE</div>
+  <a class="nav active" href="#chat"><span aria-hidden="true">◎</span> Ask Deskline</a>
+  <a class="nav" href="#about"><span aria-hidden="true">⌘</span> How it works</a>
+  <div class="side-bottom"><div class="demo-icon">ME</div><div><b>Demo employee</b><small id="identity">Employee E102</small></div></div>
+</aside>
+<main>
+<header><div><span class="crumb">Workspace / Helpdesk</span><h1>Ask Deskline</h1></div><div class="status"><span class="dot"></span><span id="system-status">Connecting…</span></div></header>
+<div class="layout">
+<section id="chat" class="chat">
+<div class="intro"><span class="small-logo">D</span><h2>How can I help you today?</h2><p>Get answers from company policies, check your leave balance, or create a support ticket.</p></div>
+<div id="starter" class="suggestions">
+<button data-question="How many annual leave days do employees get?"><span class="suggestion-icon">▤</span><strong>Annual leave policy</strong><small>Entitlement and carry forward</small></button>
+<button data-question="How many leave days does E102 have left?"><span class="suggestion-icon">◷</span><strong>My leave balance</strong><small>Look up your employee record</small></button>
+<button data-question="How do I reset my password?"><span class="suggestion-icon">⚿</span><strong>Reset my password</strong><small>Account recovery steps</small></button>
+<button data-question="Create an IT ticket for VPN access failure"><span class="suggestion-icon">＋</span><strong>Open a support ticket</strong><small>Demo IT ticket</small></button>
+</div>
+<div id="messages" role="log" aria-live="polite" aria-label="Conversation"></div>
+<div class="compose">
+<div id="voice-status" role="status"></div>
+<form id="question-form">
+<label for="question" class="sr-only">Ask a question</label>
+<textarea id="question" maxlength="600" rows="2" placeholder="Ask a question about HR or IT…" required></textarea>
+<div class="compose-actions"><button type="button" id="mic" class="mic" title="Speak a question">🎙 <span>Speak</span></button><label class="speak-toggle"><input id="speak-replies" type="checkbox" checked> Read replies aloud</label><button id="send" type="submit" class="send">Send <span aria-hidden="true">↑</span></button></div>
+</form><p class="footnote">Synthetic demo data only. Verify policies with your organisation before acting.</p>
+</div>
+</section>
+<aside class="inspector" id="about">
+<div class="panel-head"><h2>Agent activity</h2><span class="live"><span class="dot"></span> Live</span></div>
+<div class="panel-body"><p class="panel-label">LAST RUN</p><div id="trace" class="empty">Ask a question to inspect how the agent handles it.</div>
+<hr><p class="panel-label">SOURCES</p><div id="sources" class="empty">Verified policy citations and MCP data references appear here.</div>
+<hr><p class="panel-label">SAFETY CONTROLS</p><div class="control"><span>✓</span> Input screening</div><div class="control"><span>✓</span> Self-service employee scope</div><div class="control"><span>✓</span> Tool allowlist</div><div class="control"><span>✓</span> Output redaction</div>
+<div class="note"><b>Demo scope</b><p>Local sandbox; the employee identity is fixed by configuration, not real authentication. No external ticket is opened.</p></div></div>
+</aside>
+</div>
+</main>
+<script src="/app.js" defer></script>
+</body></html>
